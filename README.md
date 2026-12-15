@@ -24,22 +24,22 @@ This is the official static website for **Kuron Tag**. No build step, no framewo
 ---
 
 ## Project Structure
-kuron-tag/
-├── index.html
-├── experience.html
-├── worlds.html
-├── gameplay.html
-├── staff.html
-├── community.html
-├── styles.css
-├── script.js
-├── vercel.json
-├── README.md
-└── images/
-├── kuron-tag-logo.webp
-├── gameplay-01.webp
-├── gameplay-02.webp
-└── gameplay-03.webp
+
+- `index.html` — Home
+- `experience.html` — Experience
+- `worlds.html` — Worlds
+- `gameplay.html` — Gameplay
+- `staff.html` — Staff
+- `community.html` — Community
+- `styles.css` — All styling
+- `script.js` — All JavaScript
+- `vercel.json` — Clean URLs config
+- `README.md` — This file
+- `images/`
+  - `kuron-tag-logo.webp`
+  - `gameplay-01.webp`
+  - `gameplay-02.webp`
+  - `gameplay-03.webp`
 
 ---
 
