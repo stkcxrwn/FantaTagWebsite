@@ -843,3 +843,32 @@ footer p {
     scroll-behavior: auto !important;
   }
 }
+/* ---------- Stacked CTA buttons in community box ---------- */
+.cta-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.cta-stack .btn {
+  margin-top: 0;
+  width: 100%;
+  max-width: 260px;
+  justify-content: center;
+}
+
+/* Game button — inverted style so it stands out from Discord */
+.btn-game {
+  background: transparent;
+  color: var(--lime);
+  border: 1px solid var(--lime);
+  box-shadow: none;
+}
+
+.btn-game:hover {
+  background: var(--lime);
+  color: #0a0f14;
+  box-shadow: 0 10px 32px rgba(196, 243, 106, .45);
+}
