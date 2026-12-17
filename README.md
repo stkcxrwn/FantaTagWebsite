@@ -1,4 +1,4 @@
-# KURON TAG — Official Website
+# Fanta Tag — Official Website
 
 > **Move Different.** A movement-focused multiplayer game.
 
@@ -6,7 +6,7 @@
 
 ## About
 
-This is the official static website for **Kuron Tag**. No build step, no framework, no dependencies — just HTML, CSS, and JavaScript. Drop it on any static host and it works.
+This is the official static website for **Fanta Tag**. No build step, no framework, no dependencies — just HTML, CSS, and JavaScript. Drop it on any static host and it works.
 
 ---
 
@@ -36,7 +36,7 @@ This is the official static website for **Kuron Tag**. No build step, no framewo
 - `vercel.json` — Clean URLs config
 - `README.md` — This file
 - `images/`
-  - `kuron-tag-logo.webp`
+  - `Fanta Tag-logo.webp`
   - `gameplay-01.webp`
   - `gameplay-02.webp`
   - `gameplay-03.webp`
@@ -91,4 +91,4 @@ That's it. Vercel will serve the site as-is.
 
 ---
 
-© Kuron Tag Official
+© Fanta Tag Official
